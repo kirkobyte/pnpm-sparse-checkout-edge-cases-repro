@@ -1,5 +1,5 @@
 {
-  "name": "pnpm-remove-sparse-repro",
+  "name": "pnpm-sparse-checkout-edge-cases-repro",
   "private": true,
   "packageManager": "pnpm@12.25.1"
 }
