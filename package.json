@@ -1,0 +1,5 @@
+{
+  "name": "pnpm-remove-sparse-repro",
+  "private": true,
+  "packageManager": "pnpm@12.25.1"
+}
